@@ -20,13 +20,14 @@
 ---
 
 ### Week 2 Notes
+- The sorting table for a quick summary is in Appendix 1.0
 - Insertion Sort: This is like sorting cards.
     - This is an in-place algorithm
     - Best case complexity is in O(n): The array is sorted
     - Average case complexity is in O(n^2)
     - Worst case complexity is in O(n^2): The array is in descending order
 - Merge sort: This is a divide and conquer algorithm similar to dividing the deck of cards into subdecks
-    - The implementation in class requires auxiliary space in O(n) but an in-place variant exists! [Appendix 1.0]
+    - The implementation in class requires auxiliary space in O(n) but an in-place variant exists! [Appendix 2.0]
     - Best case time complexity is in O(n*log(n))
     - Avg case time complexity is in O(n*log(n))
     - Worst case time is in O(n*log(n))
@@ -52,7 +53,7 @@
     - It starts from the middle of the array and calls heapify on every node from len/2 to 1
     - It is an in-place algorithm
     - Runtime complexity is O(n)
-    - It looks like the complexity should be O(n*log(n)) but O(n) is a tighter bound [Appendix 2.0]
+    - It looks like the complexity should be O(n*log(n)) but O(n) is a tighter bound [Appendix 3.0]
 - Quicksort
     - This is an in-place algorithm
     - We first relocate the pivot and the comparison that triggers a swap is "less than"
@@ -61,3 +62,36 @@
     - Best case time complexity is in O(n * log(n)): When the division is nearly equal
     - Average case time complexity is in O(n*log(n)): Partially unequal division
     - Randomized quicksort uses random pivot
+
+### Appendix
+- Appendix 1.0
+
+| Algorithm | Worst-Case Time | Avg Case Time | Best Case Time | Space Complexity | Comments |
+| --------- | --------------- | ------------- | -------------- | ---------------- | ------- |
+| Insertion Sort | O(n^2) | O(n^2) | O(n) | O(1) | - |
+| Merge Sort | O(n * log(n)) | O(n * log(n)) | O(n * log(n)) | O(n) [Can be O(1)] | - |
+| Heapify | O(log n) | O(log n) | O(1) | O(1) | - |
+| Buildheap | O(n) | O(n) | O(n) | O(1) | - |
+| Heapsort | O(n * log(n)) | O(n * log(n)) | O(n * log(n)) | O(1) | Fast in practice |
+| Quicksort | O(n^2) | O(n * log(n)) | O(n * log(n)) | O(1) | - |
+| BST Insert | O(n) | O(log n) | O(1) | O(1) | - |
+| BST Delete | O(n) | O(log n) | O(1) | O(1) | - |
+| BST Search | O(n) | O(log n) | O(1) | O(1) | - |
+| BST Sort   | O(n^2) | O(n * log(n)) | O(n * log(n)) | O(n) | - |
+| AVL Insert | O(log n) | O(log n) | O(1) | O(1) | - |
+| AVL Delete | O(log n) | O(log n) | O(1) | O(1) | - |
+| AVL Search | O(log n) | O(log n) | O(1) | O(1) | - |
+| AVL Sort   | O(n * log n) | O(n * log n) | O(n * log n) | O(n) | - |
+| Skip List (randomized) Search | O(log n) | O(log n) | O(log n) | O(1) | - |
+| Skip List (randomized) Delete /Insert | O(1) | O(1) | O(1) | O(1) | If search is already called |
+| Skip List (randomized) Min/Max | O(1) | O(1) | O(1) | O(1) | - |
+| Skip List (randomized) Successor/Predecessor | O(1) | O(1) | O(1) | O(1) | - |
+| Counting Sort | O(n + k) | O(n + k) | O(n + k) | O(n + k) | n: number of elements, k: range of elemensts|
+| Radix Sort | O(dn + 10d) | O(dn + 10d) | O(dn + 10d) | O(n + 10) | [For decimal base] d: max number of digits in an elem |
+| Bucket Sort | O(n^2) | O(n) | O(n + k) | O(n + k) | n: number of buckets, k: avg. elements in each bucket |
+ 
+
+
+
+
+
