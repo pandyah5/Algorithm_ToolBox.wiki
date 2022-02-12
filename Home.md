@@ -72,22 +72,22 @@
 | Merge Sort | O(n * log(n)) | O(n * log(n)) | O(n * log(n)) | O(n) [Can be O(1)] | - |
 | Heapify | O(log n) | O(log n) | O(1) | O(1) | - |
 | Buildheap | O(n) | O(n) | O(n) | O(1) | - |
-| Heapsort | O(n * log(n)) | O(n * log(n)) | O(n * log(n)) | O(1) | Fast in practice |
-| Quicksort | O(n^2) | O(n * log(n)) | O(n * log(n)) | O(1) | - |
+| Heapsort | O(n * log(n)) | O(n * log(n)) | O(n * log(n)) | O(1) | - |
+| Quicksort | O(n^2) | O(n * log(n)) | O(n * log(n)) | O(1) | Fast in practice |
 | BST Insert | O(n) | O(log n) | O(1) | O(1) | - |
 | BST Delete | O(n) | O(log n) | O(1) | O(1) | - |
 | BST Search | O(n) | O(log n) | O(1) | O(1) | - |
 | BST Sort   | O(n^2) | O(n * log(n)) | O(n * log(n)) | O(n) | - |
-| AVL Insert | O(log n) | O(log n) | O(1) | O(1) | - |
-| AVL Delete | O(log n) | O(log n) | O(1) | O(1) | - |
-| AVL Search | O(log n) | O(log n) | O(1) | O(1) | - |
+| AVL Insert | O(log n) | O(log n) | O(1) | O(1) | Tree is already formed |
+| AVL Delete | O(log n) | O(log n) | O(1) | O(1) | Tree is already formed |
+| AVL Search | O(log n) | O(log n) | O(1) | O(1) | Tree is already formed |
 | AVL Sort   | O(n * log n) | O(n * log n) | O(n * log n) | O(n) | - |
 | Skip List (randomized) Search | O(log n) | O(log n) | O(log n) | O(1) | - |
 | Skip List (randomized) Delete /Insert | O(1) | O(1) | O(1) | O(1) | If search is already called |
 | Skip List (randomized) Min/Max | O(1) | O(1) | O(1) | O(1) | - |
 | Skip List (randomized) Successor/Predecessor | O(1) | O(1) | O(1) | O(1) | - |
 | Counting Sort | O(n + k) | O(n + k) | O(n + k) | O(n + k) | n: number of elements, k: range of elemensts|
-| Radix Sort | O(dn + 10d) | O(dn + 10d) | O(dn + 10d) | O(n + 10) | [For decimal base] d: max number of digits in an elem |
+| Radix Sort | O(dn + 10d) | O(dn + 10d) | O(dn + 10d) | O(n + 10) | [For decimal base] d: max number of digits in an elem; Using counting sort|
 | Bucket Sort | O(n^2) | O(n) | O(n + k) | O(n + k) | n: number of buckets, k: avg. elements in each bucket |
  
 
