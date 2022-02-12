@@ -17,3 +17,47 @@
     - T(n) = Theta(n^log_b(a)): If f(n) = O(n^log_b(a) - epsilon, where epsilon > 0
     - T(n) = Theta(n^log_b(a) * log(n)): If f(n) = Theta (n^log_b(a)), where epsilon > 0
     - T(n) = Theta(f(n)): If f(n) = Omega (n^log_b(a) + epsilon) AND a f(n/b) < c f(n), where epsilon > 0 and c < 1
+---
+
+### Week 2 Notes
+- Insertion Sort: This is like sorting cards.
+    - This is an in-place algorithm
+    - Best case complexity is in O(n): The array is sorted
+    - Average case complexity is in O(n^2)
+    - Worst case complexity is in O(n^2): The array is in descending order
+- Merge sort: This is a divide and conquer algorithm similar to dividing the deck of cards into subdecks
+    - The implementation in class requires auxiliary space in O(n) but an in-place variant exists! [Appendix 1.0]
+    - Best case time complexity is in O(n*log(n))
+    - Avg case time complexity is in O(n*log(n))
+    - Worst case time is in O(n*log(n))
+- Heap
+    - Heap is a complete binary tree: All levels are completely filled except possibly the last level and the last level has all keys as left as possible
+    - In a max heap the root is the largest element and nodes at a particular level have values greater than those present at larger depths.
+    - Parent: i, Left-child: floor(2i), Right-child: floor(2i + 1)
+- Heapsort: It uses Heapify and buildheap to sort the array [Assuming Max heap]
+    - In heapsort, we pop the root of a max heap, add it to the end and call heapify on the new root recursively.
+    - Best case time complexity is in O(n*log(n))
+    - Avg case time complexity is in O(n*log(n) 
+    - Worst case time complexity is in O(n*log(n))
+- Heapify
+    - It is a top down approach
+    - It is called on a specific node and compares the max element with left and right child
+    - Then it replaces the node with max element and recursively calls itself on the child that was swapped
+    - Runtime complexity is in O(log(n)) for worst case
+    - Best case complexity is in O(1)
+    - Average time complexity is in O(log(n))
+    - It's an in-place algorithm
+- Buildheap
+    - Build heap calls heapify from the bottom up
+    - It starts from the middle of the array and calls heapify on every node from len/2 to 1
+    - It is an in-place algorithm
+    - Runtime complexity is O(n)
+    - It looks like the complexity should be O(n*log(n)) but O(n) is a tighter bound [Appendix 2.0]
+- Quicksort
+    - This is an in-place algorithm
+    - We first relocate the pivot and the comparison that triggers a swap is "less than"
+    - The left of pivot and right of pivot are recursively fed to quicksort and the result is merged
+    - Worst case time complexity is in O(n^2): Sorted array, with end element as pivot
+    - Best case time complexity is in O(n * log(n)): When the division is nearly equal
+    - Average case time complexity is in O(n*log(n)): Partially unequal division
+    - Randomized quicksort uses random pivot
